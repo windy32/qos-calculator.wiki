@@ -181,70 +181,7 @@ In the left image of the latter, the x axis is the latency in milliseconds, and 
 
 In my imagination, the final system would be a benchmark system with data management functionality. The report generated may looks like this (the scores below are imaginary):
 
-<table cellpadding='5' cellspacing='0' border='1'>
-<tr>
-<blockquote><th>Router Model</th>
-<th>Firmware</th>
-<th>Bandwidth</th>
-<th>QoS Scheme</th>
-<th>Parameters</th>
-<th>Score</th>
-<th>Notes</th>
-</tr>
-<tr>
-<th>Throughput</th>
-<th>Delay Control</th>
-<th>Fairness</th>
-<th>Details</th>
-</tr>
-<tr>
-<td>D-Link DIR-600 B2</td>
-<td>Factory Default (2.01)</td>
-<td>2 Mbps / 256 Kbps</td>
-<td>None</td>
-<td>-</td>
-<td>0.97</td>
-<td>0.32</td>
-<td>0.27</td>
-<td>...</td>
-<td></td>
-</tr>
-<tr>
-<td>D-Link DIR-600 B2</td>
-<td>DD-WRT (rev. 14896)</td>
-<td>2 Mbps / 256 Kbps</td>
-<td>WAN / HTB</td>
-<td>1700 / 240</td>
-<td>0.89</td>
-<td>0.77</td>
-<td>0.69</td>
-<td>...</td>
-<td></td>
-</tr>
-<tr>
-<td>Netcore NW618</td>
-<td>WayOS BCM (2.1.115)</td>
-<td>2 Mbps / 256 Kbps</td>
-<td>Automatic</td>
-<td>-</td>
-<td>0.95</td>
-<td>0.82</td>
-<td>0.77</td>
-<td>...</td>
-<td></td>
-</tr>
-<tr>
-<td>Netgear WGR614 v6</td>
-<td>Tomato DualWAN 1.28.0542</td>
-<td>2 Mbps / 256 Kbps</td>
-<td>QoS Script v4</td>
-<td>...</td>
-<td>0.85</td>
-<td>0.66</td>
-<td>0.71</td>
-<td>...</td>
-<td></td>
-</tr></table></blockquote>
+<img src='https://github.com/windy32/qos-calculator/blob/master/web/benchmark-table.png' />
 
 Well, the blueprint may sound good. However, after develop for months, I realized that I have lumped too many features together into a single system. So it is not likely to be finished in a reasonable period of time.
 
